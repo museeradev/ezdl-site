@@ -1679,7 +1679,7 @@ body.is-ready .conv-page .hero-cta-note { animation: hero-in 0.7s var(--ease) 0.
 /* The converter box */
 .conv-card {
   position: relative;
-  max-width: 780px;
+  max-width: 980px; /* same width as the steps / upsell boxes below */
   margin: 34px auto 0;
   padding: 26px 28px 28px;
   border-radius: 5px;
