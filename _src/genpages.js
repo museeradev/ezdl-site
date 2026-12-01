@@ -74,6 +74,14 @@ function page(p) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Analytics: visit counts only, advertising features off -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1R2GBQVS3B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1R2GBQVS3B', { allow_google_signals: false, allow_ad_personalization_signals: false });
+</script>
 <title>${p.title}</title>
 <meta name="description" content="${p.description}">
 <link rel="canonical" href="https://ezdl.net${p.path}">
