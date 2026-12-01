@@ -10,6 +10,7 @@ const ICON_LINK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 const ICON_MUSIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /><path d="M16 17m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /><path d="M9 17v-13h10v13" /><path d="M9 8h10" /></svg>';
 const ICON_VIDEO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10l4.553 -2.276a1 1 0 0 1 1.447 .894v6.764a1 1 0 0 1 -1.447 .894l-4.553 -2.276v-4z" /><path d="M3 6m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z" /></svg>';
 const ICON_CONVERT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" /><path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" /></svg>';
+const ICON_CHEVRON = '<svg class="conv-select-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6l6 -6" /></svg>';
 const PLUS = '<span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg></span>';
 
 const header = (file) => {
@@ -114,18 +115,19 @@ ${header(p.file)}
         <a class="conv-tab" href="/youtube-to-mp4"${p.format === 'mp4' ? ' aria-current="page"' : ''}>${ICON_VIDEO}MP4 video</a>
       </div>
 
-      <div class="conv-field">
-        <span class="conv-field-icon" aria-hidden="true">${ICON_LINK}</span>
-        <label class="sr-only" for="convUrl">YouTube link</label>
-        <input class="conv-input" id="convUrl" name="url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="Paste a YouTube link here" required>
-        <button class="conv-paste" id="convPaste" type="button">Paste</button>
-      </div>
-
-      <div class="conv-settings">
-        <fieldset class="conv-chips">
-          <legend class="conv-settings-label">${p.format === 'mp3' ? 'Audio quality' : 'Video quality'}</legend>
-${p.options.map(([v, l, sel]) => `          <label class="conv-chip"><input type="radio" name="quality" value="${v}"${sel ? ' checked' : ''}><span>${l}</span></label>`).join('\n')}
-        </fieldset>
+      <div class="conv-row">
+        <div class="conv-field">
+          <span class="conv-field-icon" aria-hidden="true">${ICON_LINK}</span>
+          <label class="sr-only" for="convUrl">YouTube link</label>
+          <input class="conv-input" id="convUrl" name="url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="Paste a YouTube link here" required>
+          <div class="conv-select-wrap">
+            <label class="sr-only" for="convQuality">${p.format === 'mp3' ? 'Audio quality' : 'Video quality'}</label>
+            <select class="conv-select" id="convQuality" name="quality">
+${p.options.map(([v, l, sel]) => `              <option value="${v}"${sel ? ' selected' : ''}>${l}</option>`).join('\n')}
+            </select>
+            ${ICON_CHEVRON}
+          </div>
+        </div>
         <button class="btn-accent conv-go" id="convSubmit" type="submit">${ICON_CONVERT}<span>Convert</span></button>
       </div>
 
@@ -213,9 +215,9 @@ const pages = [
     eyebrow: 'Free online tool',
     h1: 'YouTube to <em>MP3 Converter</em>',
     sub: 'Paste a YouTube link and get an MP3 in up to 320 kbps. Free, no sign-up, nothing to install.',
-    options: [[320, '320 kbps', true], [256, '256'], [192, '192'], [128, '128'], [64, '64']],
+    options: [[320, '320 kbps', true], [256, '256 kbps'], [192, '192 kbps'], [128, '128 kbps'], [64, '64 kbps']],
     note: 'Works with videos, Shorts and music &middot; free &middot; no sign-up',
-    step2: 'Paste it into the box above and choose a bitrate. 320 kbps is the best quality, 128 kbps makes smaller files.',
+    step2: 'Paste it into the box above and pick a bitrate from the menu. 320 kbps is the best quality, 128 kbps makes smaller files.',
     step3: 'Press Convert, then Download when your MP3 is ready, usually within a few seconds.',
     faqHead: 'YouTube to MP3, answered',
     faq: [
@@ -241,7 +243,7 @@ const pages = [
     sub: 'Save any YouTube video as an MP4, from 360p up to 4K. Free, no sign-up, nothing to install.',
     options: [[2160, '4K'], [1440, '1440p'], [1080, '1080p', true], [720, '720p'], [480, '480p'], [360, '360p']],
     note: 'Works with videos and Shorts &middot; free &middot; no sign-up',
-    step2: 'Paste it into the box above and choose a quality. 1080p is a good default; 4K needs a video uploaded in 4K.',
+    step2: 'Paste it into the box above and pick a quality from the menu. 1080p is a good default; 4K needs a video uploaded in 4K.',
     step3: 'Press Convert, then Download when your MP4 is ready. Longer and higher quality videos take a little longer.',
     faqHead: 'YouTube to MP4, answered',
     faq: [

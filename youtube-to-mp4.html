@@ -63,23 +63,24 @@
         <a class="conv-tab" href="/youtube-to-mp4" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10l4.553 -2.276a1 1 0 0 1 1.447 .894v6.764a1 1 0 0 1 -1.447 .894l-4.553 -2.276v-4z" /><path d="M3 6m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z" /></svg>MP4 video</a>
       </div>
 
-      <div class="conv-field">
-        <span class="conv-field-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15l6 -6" /><path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" /><path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" /></svg></span>
-        <label class="sr-only" for="convUrl">YouTube link</label>
-        <input class="conv-input" id="convUrl" name="url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="Paste a YouTube link here" required>
-        <button class="conv-paste" id="convPaste" type="button">Paste</button>
-      </div>
-
-      <div class="conv-settings">
-        <fieldset class="conv-chips">
-          <legend class="conv-settings-label">Video quality</legend>
-          <label class="conv-chip"><input type="radio" name="quality" value="2160"><span>4K</span></label>
-          <label class="conv-chip"><input type="radio" name="quality" value="1440"><span>1440p</span></label>
-          <label class="conv-chip"><input type="radio" name="quality" value="1080" checked><span>1080p</span></label>
-          <label class="conv-chip"><input type="radio" name="quality" value="720"><span>720p</span></label>
-          <label class="conv-chip"><input type="radio" name="quality" value="480"><span>480p</span></label>
-          <label class="conv-chip"><input type="radio" name="quality" value="360"><span>360p</span></label>
-        </fieldset>
+      <div class="conv-row">
+        <div class="conv-field">
+          <span class="conv-field-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15l6 -6" /><path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" /><path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" /></svg></span>
+          <label class="sr-only" for="convUrl">YouTube link</label>
+          <input class="conv-input" id="convUrl" name="url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="Paste a YouTube link here" required>
+          <div class="conv-select-wrap">
+            <label class="sr-only" for="convQuality">Video quality</label>
+            <select class="conv-select" id="convQuality" name="quality">
+              <option value="2160">4K</option>
+              <option value="1440">1440p</option>
+              <option value="1080" selected>1080p</option>
+              <option value="720">720p</option>
+              <option value="480">480p</option>
+              <option value="360">360p</option>
+            </select>
+            <svg class="conv-select-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6l6 -6" /></svg>
+          </div>
+        </div>
         <button class="btn-accent conv-go" id="convSubmit" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" /><path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" /></svg><span>Convert</span></button>
       </div>
 
@@ -106,7 +107,7 @@
   <div class="conv-step">
     <span class="conv-step-n">2</span>
     <h3>Paste and pick quality</h3>
-    <p>Paste it into the box above and choose a quality. 1080p is a good default; 4K needs a video uploaded in 4K.</p>
+    <p>Paste it into the box above and pick a quality from the menu. 1080p is a good default; 4K needs a video uploaded in 4K.</p>
   </div>
   <div class="conv-step">
     <span class="conv-step-n">3</span>

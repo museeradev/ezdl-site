@@ -63,22 +63,23 @@
         <a class="conv-tab" href="/youtube-to-mp4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10l4.553 -2.276a1 1 0 0 1 1.447 .894v6.764a1 1 0 0 1 -1.447 .894l-4.553 -2.276v-4z" /><path d="M3 6m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z" /></svg>MP4 video</a>
       </div>
 
-      <div class="conv-field">
-        <span class="conv-field-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15l6 -6" /><path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" /><path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" /></svg></span>
-        <label class="sr-only" for="convUrl">YouTube link</label>
-        <input class="conv-input" id="convUrl" name="url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="Paste a YouTube link here" required>
-        <button class="conv-paste" id="convPaste" type="button">Paste</button>
-      </div>
-
-      <div class="conv-settings">
-        <fieldset class="conv-chips">
-          <legend class="conv-settings-label">Audio quality</legend>
-          <label class="conv-chip"><input type="radio" name="quality" value="320" checked><span>320 kbps</span></label>
-          <label class="conv-chip"><input type="radio" name="quality" value="256"><span>256</span></label>
-          <label class="conv-chip"><input type="radio" name="quality" value="192"><span>192</span></label>
-          <label class="conv-chip"><input type="radio" name="quality" value="128"><span>128</span></label>
-          <label class="conv-chip"><input type="radio" name="quality" value="64"><span>64</span></label>
-        </fieldset>
+      <div class="conv-row">
+        <div class="conv-field">
+          <span class="conv-field-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15l6 -6" /><path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" /><path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" /></svg></span>
+          <label class="sr-only" for="convUrl">YouTube link</label>
+          <input class="conv-input" id="convUrl" name="url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="Paste a YouTube link here" required>
+          <div class="conv-select-wrap">
+            <label class="sr-only" for="convQuality">Audio quality</label>
+            <select class="conv-select" id="convQuality" name="quality">
+              <option value="320" selected>320 kbps</option>
+              <option value="256">256 kbps</option>
+              <option value="192">192 kbps</option>
+              <option value="128">128 kbps</option>
+              <option value="64">64 kbps</option>
+            </select>
+            <svg class="conv-select-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6l6 -6" /></svg>
+          </div>
+        </div>
         <button class="btn-accent conv-go" id="convSubmit" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" /><path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" /></svg><span>Convert</span></button>
       </div>
 
@@ -105,7 +106,7 @@
   <div class="conv-step">
     <span class="conv-step-n">2</span>
     <h3>Paste and pick quality</h3>
-    <p>Paste it into the box above and choose a bitrate. 320 kbps is the best quality, 128 kbps makes smaller files.</p>
+    <p>Paste it into the box above and pick a bitrate from the menu. 320 kbps is the best quality, 128 kbps makes smaller files.</p>
   </div>
   <div class="conv-step">
     <span class="conv-step-n">3</span>

@@ -9,13 +9,11 @@
 
   var format = form.getAttribute('data-format') === 'mp4' ? 'mp4' : 'mp3';
   var input = document.getElementById('convUrl');
-  var chips = form.querySelectorAll('input[name="quality"]');
+  var quality = document.getElementById('convQuality');
   function qualityValue() {
-    for (var i = 0; i < chips.length; i++) if (chips[i].checked) return Number(chips[i].value);
-    return null;
+    return quality ? Number(quality.value) : null;
   }
   var submit = document.getElementById('convSubmit');
-  var pasteBtn = document.getElementById('convPaste');
   var status = document.getElementById('convStatus');
   var statusTitle = document.getElementById('convStatusTitle');
   var statusMsg = document.getElementById('convStatusMsg');
@@ -60,7 +58,7 @@
   function setBusy(busy) {
     submit.disabled = busy;
     input.readOnly = busy;
-    for (var i = 0; i < chips.length; i++) chips[i].disabled = busy;
+    if (quality) quality.disabled = busy;
   }
 
   function fail(code) {
@@ -139,19 +137,6 @@
     input.value = url;
     run(url);
   });
-
-  if (pasteBtn) {
-    if (!navigator.clipboard || !navigator.clipboard.readText) {
-      pasteBtn.hidden = true;
-    } else {
-      pasteBtn.addEventListener('click', function () {
-        navigator.clipboard.readText().then(function (t) {
-          if (t) input.value = t.trim();
-          input.focus();
-        }).catch(function () { input.focus(); });
-      });
-    }
-  }
 
   againBtn.addEventListener('click', function () {
     runId++;
