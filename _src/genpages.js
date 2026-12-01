@@ -54,7 +54,6 @@ const footer = `<footer>
       <a href="privacy.html">Privacy Policy</a>
       <a href="licenses.html">Licenses</a>
     </nav>
-    <span>FREE ONLINE TOOLS &middot; WINDOWS APP</span>
   </div>
 </footer>`;
 
