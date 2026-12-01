@@ -15,3 +15,6 @@ node_modules
 # Not part of the site — stray ComfyUI install, not meant to be deployed.
 img/ComfyUI_windows_portable_nvidia/
 img/ComfyUI_windows_portable_nvidia.7z
+
+# Page generator sources (not served)
+_src

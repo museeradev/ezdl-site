@@ -107,13 +107,11 @@
       if (data.status === 'done' && data.downloadUrl) {
         show('done');
         statusTitle.textContent = data.title || 'Your file is ready';
-        statusMsg.textContent = 'Your download should start automatically. If it doesn’t, use the button below.';
+        statusMsg.textContent = 'Your ' + format.toUpperCase() + ' is ready. Press Download to save it.';
         downloadLink.href = data.downloadUrl;
         downloadLink.querySelector('span').textContent = 'Download ' + format.toUpperCase();
         setBusy(false);
-        // The link is a short-lived signed file link that already downloads
-        // as an attachment, so navigating to it keeps this page in place.
-        window.location.href = data.downloadUrl;
+        downloadLink.focus();
         return;
       }
       if (data.status === 'processing') {

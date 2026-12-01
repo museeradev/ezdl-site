@@ -1974,3 +1974,56 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
 .conv-go:disabled svg { animation: conv-spin 1s linear infinite; }
 @keyframes conv-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .conv-go:disabled svg { animation: none; } }
+
+/* Long-form guide on the converter pages */
+.conv-article {
+  max-width: 760px;
+  margin: 90px auto 0;
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+.conv-article h2 {
+  margin: 48px 0 12px;
+  color: var(--text);
+  font-size: clamp(22px, 3.2vw, 28px);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.conv-article h2:first-child { margin-top: 0; }
+.conv-article p { margin: 0 0 14px; }
+.conv-article b { color: var(--text); font-weight: 600; }
+.conv-article a { color: var(--accent); }
+.conv-article code {
+  font-family: var(--mono);
+  font-size: 0.88em;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--surface-2);
+  color: var(--text);
+}
+.conv-article ol, .conv-article ul { margin: 0 0 14px; padding-left: 22px; }
+.conv-article li { margin-bottom: 8px; padding-left: 4px; }
+.conv-article li::marker { color: var(--accent); font-family: var(--mono); font-size: 0.9em; }
+.conv-table-wrap { overflow-x: auto; margin: 6px 0 18px; }
+.conv-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+.conv-table th, .conv-table td {
+  padding: 11px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.conv-table thead th {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.conv-table td:first-child { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.conv-table td { font-variant-numeric: tabular-nums; }
