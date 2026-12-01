@@ -248,7 +248,7 @@ const pages = [
     title: 'YouTube to MP4: Free YouTube Video Downloader | EZDL',
     description: 'Download YouTube videos as MP4 for free, from 360p up to 4K. Paste a link, pick a quality, download. No sign-up, no software.',
     eyebrow: 'Free online tool',
-    h1: 'YouTube to MP4: <em>YouTube Video Downloader</em>',
+    h1: 'YouTube to <em>MP4</em>',
     sub: 'Save any YouTube video as an MP4, from 360p up to 4K. Free, no sign-up, nothing to install.',
     options: [[2160, '4K'], [1440, '1440p'], [1080, '1080p', true], [720, '720p'], [480, '480p'], [360, '360p']],
     note: 'Works with videos and Shorts &middot; free &middot; no sign-up',
