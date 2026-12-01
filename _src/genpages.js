@@ -134,12 +134,15 @@ ${p.options.map(([v, l, sel]) => `              <option value="${v}"${sel ? ' se
       </div>
 
       <div class="conv-status" id="convStatus" role="status" aria-live="polite" hidden>
-        <p class="conv-status-title" id="convStatusTitle"></p>
-        <p class="conv-status-msg" id="convStatusMsg"></p>
-        <div class="conv-bar is-indeterminate" id="convBar"><div class="conv-bar-fill" id="convBarFill"></div></div>
-        <div class="conv-done-actions" id="convDone" hidden>
-          <a class="btn-accent" id="convDownload" href="#" rel="nofollow">${ICON_DL}<span>Download</span></a>
-          <button class="conv-again" id="convAgain" type="button">Convert another</button>
+        <img class="conv-thumb" id="convThumb" alt="" width="320" height="180" referrerpolicy="no-referrer" hidden>
+        <div class="conv-status-body">
+          <p class="conv-status-title" id="convStatusTitle"></p>
+          <p class="conv-status-msg" id="convStatusMsg"></p>
+          <div class="conv-bar is-indeterminate" id="convBar"><div class="conv-bar-fill" id="convBarFill"></div></div>
+          <div class="conv-done-actions" id="convDone" hidden>
+            <a class="btn-accent" id="convDownload" href="#" rel="nofollow">${ICON_DL}<span>Download</span></a>
+            <button class="conv-again" id="convAgain" type="button">Convert another</button>
+          </div>
         </div>
       </div>
     </form>
