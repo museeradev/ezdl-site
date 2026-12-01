@@ -16,7 +16,7 @@
   --accent: #00d4aa;
   --accent-2: #16e9c1;
   --accent-hover: #00b894;
-  --accent-grad: linear-gradient(135deg, #16e9c1 0%, #00d4aa 48%, #00a88c 100%);
+  --accent-grad: linear-gradient(#00d4aa, #00d4aa); /* solid: no gradients on the site */
   --accent-soft: rgba(0, 212, 170, 0.15);
   --accent-soft-strong: rgba(0, 212, 170, 0.32);
   --on-accent: #04231d;
@@ -50,10 +50,10 @@
   --accent: #017360;
   --accent-2: #00d4aa;
   --accent-hover: #008f78;
-  --accent-grad: linear-gradient(135deg, #019174 0%, #017360 55%, #015647 100%);
+  --accent-grad: linear-gradient(#017360, #017360); /* solid */
   --accent-soft: rgba(0, 212, 170, 0.14);
   --accent-soft-strong: rgba(0, 212, 170, 0.24);
-  --on-accent: #04231d;
+  --on-accent: #ffffff;
   --rec: #dc2626;
   --amber: #c07d12;
 
@@ -1949,7 +1949,7 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
   padding: 30px;
   border-radius: 5px;
   border: 1px solid var(--accent-soft-strong);
-  background: linear-gradient(135deg, var(--accent-soft), transparent 70%), var(--surface);
+  background: var(--surface);
   display: flex;
   align-items: center;
   justify-content: space-between;
