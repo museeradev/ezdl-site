@@ -2073,3 +2073,13 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
   .conv-input { padding-right: 130px; }
   .conv-select { padding-left: 10px; }
 }
+
+/* Converter sits directly on the page: no surrounding box */
+.conv-card,
+.conv-card:where(*) {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+@media (max-width: 640px) { .conv-card { padding: 0; } }
