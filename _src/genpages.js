@@ -100,6 +100,8 @@ function page(p) {
 </head>
 <body>
 
+<div class="cursor-blob" id="cursorBlob" aria-hidden="true"></div>
+
 ${header(p.file)}
 
 <main class="conv-page">
