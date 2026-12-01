@@ -144,6 +144,11 @@ ${p.options.map(([v, l, sel]) => `              <option value="${v}"${sel ? ' se
       </div>
     </form>
     <p class="hero-cta-note">${p.note}</p>
+    <div class="conv-donate" data-donate hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" /></svg>
+      <p><b>EZDL is ad-free</b> and runs on donations. If it saved you time, please consider supporting us.</p>
+      <a class="conv-donate-btn" href="#" target="_blank" rel="noopener">Donate</a>
+    </div>
   </div>
 </section>
 

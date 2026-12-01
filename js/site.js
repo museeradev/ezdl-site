@@ -173,6 +173,16 @@
     });
   }
 
+  // --- donation notice: shown only once a donation link is configured ---
+  var donateUrl = window.EZDL_DONATE_URL;
+  if (donateUrl) {
+    document.querySelectorAll('[data-donate]').forEach(function (el) {
+      var link = el.matches('a') ? el : el.querySelector('a');
+      if (link) link.href = donateUrl;
+      el.hidden = false;
+    });
+  }
+
   // --- reveal sections as they enter the viewport ---
   var revealEls = document.querySelectorAll('.reveal');
   if (revealEls.length) {
