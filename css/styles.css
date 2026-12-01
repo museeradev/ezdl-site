@@ -1684,25 +1684,12 @@ body.is-ready .conv-page .hero-cta-note { animation: hero-in 0.7s var(--ease) 0.
   padding: 14px;
   border-radius: 24px;
   border: 1px solid var(--border-strong);
-  background:
-    linear-gradient(180deg, color-mix(in srgb, var(--accent) 7%, transparent), transparent 55%),
-    var(--surface);
-  box-shadow: var(--shadow-lg), 0 0 0 6px color-mix(in srgb, var(--accent) 5%, transparent);
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
   text-align: left;
   opacity: 0;
 }
 body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
-.conv-card::before {
-  /* soft accent glow behind the box */
-  content: "";
-  position: absolute;
-  inset: -40px -20px auto;
-  height: 160px;
-  z-index: -1;
-  background: radial-gradient(ellipse at 50% 60%, var(--accent-soft-strong), transparent 70%);
-  filter: blur(30px);
-  pointer-events: none;
-}
 
 .conv-tabs {
   display: inline-flex;
@@ -1854,7 +1841,6 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
   text-decoration: none;
   cursor: pointer;
   white-space: nowrap;
-  box-shadow: 0 8px 24px -8px var(--accent-soft-strong);
   transition: filter 0.2s var(--ease), transform 0.2s var(--ease);
 }
 .btn-accent svg { width: 17px; height: 17px; flex: none; }
