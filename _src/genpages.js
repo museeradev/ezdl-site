@@ -1,4 +1,4 @@
-// Generates index.html (YouTube to MP3) and youtube-to-mp4.html from one template.
+// Generates index.html (YouTube to MP4, the home page) and youtube-to-mp3.html from one template.
 const fs = require('fs');
 const path = require('path');
 // Usage (from the site root): node _src/genpages.js .
@@ -15,8 +15,8 @@ const PLUS = '<span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke
 
 const header = (file) => {
   const nav = [
-    ['/', 'YouTube to MP3', 'index.html'],
-    ['/youtube-to-mp4', 'YouTube to MP4', 'youtube-to-mp4.html'],
+    ['/', 'YouTube to MP4', 'index.html'],
+    ['/youtube-to-mp3', 'YouTube to MP3', 'youtube-to-mp3.html'],
     ['/download', 'Desktop app', 'download.html'],
     ['pricing.html', 'Pricing', 'pricing.html'],
     ['support.html', 'Support', 'support.html'],
@@ -44,8 +44,8 @@ const footer = `<footer>
   <div class="footer-inner">
     <span>EZDL &middot; VIDEO &amp; AUDIO DOWNLOADER</span>
     <nav class="footer-links">
-      <a href="/">YouTube to MP3</a>
-      <a href="/youtube-to-mp4">YouTube to MP4</a>
+      <a href="/">YouTube to MP4</a>
+      <a href="/youtube-to-mp3">YouTube to MP3</a>
       <a href="/download">Desktop app</a>
       <a href="pricing.html">Pricing</a>
       <a href="support.html">Support</a>
@@ -120,8 +120,8 @@ ${header(p.file)}
 
     <form class="conv-card" id="convForm" data-format="${p.format}" novalidate>
       <div class="conv-tabs" role="navigation" aria-label="Converter">
-        <a class="conv-tab" href="/"${p.format === 'mp3' ? ' aria-current="page"' : ''}>${ICON_MUSIC}MP3 audio</a>
-        <a class="conv-tab" href="/youtube-to-mp4"${p.format === 'mp4' ? ' aria-current="page"' : ''}>${ICON_VIDEO}MP4 video</a>
+        <a class="conv-tab" href="/"${p.format === 'mp4' ? ' aria-current="page"' : ''}>${ICON_VIDEO}MP4 video</a>
+        <a class="conv-tab" href="/youtube-to-mp3"${p.format === 'mp3' ? ' aria-current="page"' : ''}>${ICON_MUSIC}MP3 audio</a>
       </div>
 
       <div class="conv-row">
@@ -224,8 +224,8 @@ const common = (fmt) => [
 
 const pages = [
   {
-    file: 'index.html',
-    path: '/',
+    file: 'youtube-to-mp3.html',
+    path: '/youtube-to-mp3',
     format: 'mp3',
     title: 'YouTube to MP3 Converter: Free, 320 kbps | EZDL',
     description: 'Convert YouTube videos to MP3 for free, in up to 320 kbps quality. Paste a link, pick a bitrate, download. No sign-up, no software.',
@@ -250,8 +250,8 @@ const pages = [
     article: 'article-mp3.html',
   },
   {
-    file: 'youtube-to-mp4.html',
-    path: '/youtube-to-mp4',
+    file: 'index.html',
+    path: '/',
     format: 'mp4',
     title: 'YouTube to MP4: Free YouTube Video Downloader | EZDL',
     description: 'Download YouTube videos as MP4 for free, from 360p up to 4K. Paste a link, pick a quality, download. No sign-up, no software.',
