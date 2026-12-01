@@ -1682,10 +1682,10 @@ body.is-ready .conv-page .hero-cta-note { animation: hero-in 0.7s var(--ease) 0.
   max-width: 780px;
   margin: 34px auto 0;
   padding: 14px;
-  border-radius: 24px;
+  border-radius: 14px;
   border: 1px solid var(--border-strong);
   background: var(--surface);
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--shadow-sm);
   text-align: left;
   opacity: 0;
 }
@@ -1696,7 +1696,7 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
   gap: 4px;
   padding: 4px;
   margin-bottom: 12px;
-  border-radius: 14px;
+  border-radius: 9px;
   background: var(--bg);
   border: 1px solid var(--border);
 }
@@ -1705,7 +1705,7 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
   align-items: center;
   gap: 7px;
   padding: 8px 14px;
-  border-radius: 10px;
+  border-radius: 6px;
   font-family: var(--body);
   font-size: 13.5px;
   font-weight: 600;
@@ -1718,7 +1718,6 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
 .conv-tab[aria-current="page"] {
   background: var(--surface-2);
   color: var(--accent);
-  box-shadow: var(--shadow-sm);
 }
 
 .conv-field {
@@ -1738,7 +1737,7 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
   width: 100%;
   height: 62px;
   padding: 0 92px 0 50px;
-  border-radius: 16px;
+  border-radius: 10px;
   border: 1px solid var(--border-strong);
   background: var(--bg);
   color: var(--text);
@@ -1754,7 +1753,7 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
   right: 10px;
   height: 40px;
   padding: 0 14px;
-  border-radius: 11px;
+  border-radius: 7px;
   border: 1px solid var(--border-strong);
   background: var(--surface-2);
   color: var(--text-muted);
@@ -1805,7 +1804,7 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
 .conv-chip span {
   display: inline-block;
   padding: 7px 12px;
-  border-radius: 999px;
+  border-radius: 7px;
   border: 1px solid var(--border);
   background: var(--bg);
   font-family: var(--mono);
@@ -1832,7 +1831,7 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
   height: 52px;
   padding: 0 30px;
   border: none;
-  border-radius: 14px;
+  border-radius: 10px;
   background: var(--accent-grad);
   color: var(--on-accent);
   font-family: var(--body);
@@ -1855,7 +1854,7 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
 .conv-status {
   margin-top: 14px;
   padding: 16px 18px;
-  border-radius: 16px;
+  border-radius: 10px;
   background: var(--bg);
   border: 1px solid var(--border);
 }
@@ -1894,7 +1893,7 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
 .conv-again {
   height: 52px;
   padding: 0 20px;
-  border-radius: 14px;
+  border-radius: 10px;
   border: 1px solid var(--border-strong);
   background: transparent;
   color: var(--text-muted);
@@ -1960,7 +1959,7 @@ body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
 .conv-upsell p { margin: 0; color: var(--text-muted); font-size: 15px; line-height: 1.65; max-width: 540px; }
 
 @media (max-width: 640px) {
-  .conv-card { padding: 10px; border-radius: 20px; }
+  .conv-card { padding: 10px; border-radius: 12px; }
   .conv-input { height: 56px; font-size: 15px; padding-left: 44px; }
   .conv-field-icon { left: 15px; }
   .conv-settings-label { float: none; width: 100%; margin-bottom: 2px; }
