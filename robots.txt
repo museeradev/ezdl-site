@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /affiliate-dashboard
+Disallow: /affiliate-login
+Disallow: /success
+
+Sitemap: https://ezdl.net/sitemap.xml
