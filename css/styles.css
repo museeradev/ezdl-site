@@ -1692,10 +1692,11 @@ body.is-ready .conv-page .hero-cta-note { animation: hero-in 0.7s var(--ease) 0.
 body.is-ready .conv-card { animation: hero-in 0.7s var(--ease) 0.28s both; }
 
 .conv-tabs {
-  display: inline-flex;
+  display: flex;
+  width: fit-content;
   gap: 4px;
   padding: 4px;
-  margin-bottom: 20px;
+  margin: 0 auto 20px;
   border-radius: 5px;
   background: var(--bg);
   border: 1px solid var(--border);
