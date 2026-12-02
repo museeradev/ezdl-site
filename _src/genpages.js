@@ -17,9 +17,7 @@ const header = (file) => {
   const nav = [
     ['/', 'YouTube to MP4', 'index.html'],
     ['/youtube-to-mp3', 'YouTube to MP3', 'youtube-to-mp3.html'],
-    ['/download', 'Desktop app', 'download.html'],
-    ['pricing.html', 'Pricing', 'pricing.html'],
-    ['support.html', 'Support', 'support.html'],
+    ['support.html', 'Contact', 'support.html'],
   ].map(([h, l, f]) => `      <a class="legal-back" href="${h}"${f === file ? ' aria-current="page"' : ''}>${l}</a>`).join('\n');
   return `<div class="topbar wrap">
   <a class="brand" href="/">
